@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "mobile-game",
+    "slug": "mobile-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "rapid": {
+        "key": "5b246485bfmsh0b6e7b0db3bd67fp182869jsn456e5fab33ca",
+        "host": "tank01-mlb-live-in-game-real-time-statistics.p.rapidapi.com"
+      }
+    }
+  }
+}
